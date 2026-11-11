@@ -1,6 +1,6 @@
 # Animated Login Form
 
-Welcome to the **Animated Login Form** project! 🎨✨  
+Welcome to the **Animated Login Form** project! ✨  
 This project demonstrates a visually appealing and interactive login form with smooth animations, perfect for modern web applications.
 
 ## 🚀 Features
